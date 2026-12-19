@@ -1,0 +1,245 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playwright Automation Framework</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 17px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 22px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+        }
+
+        h2 {
+            color: #172554;
+            margin-bottom: 15px;
+        }
+
+        ul, ol {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        pre {
+            background: #1e293b;
+            color: #e2e8f0;
+            padding: 18px;
+            border-radius: 8px;
+            overflow-x: auto;
+            margin-top: 12px;
+        }
+
+        code {
+            font-family: Consolas, monospace;
+        }
+
+        .tech {
+            display: inline-block;
+            background: #dbeafe;
+            color: #1e40af;
+            padding: 8px 14px;
+            margin: 5px;
+            border-radius: 20px;
+        }
+
+        .github {
+            display: inline-block;
+            background: #172554;
+            color: white;
+            padding: 12px 22px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-top: 12px;
+        }
+
+        .github:hover {
+            background: #2563eb;
+        }
+
+        footer {
+            text-align: center;
+            background: #172554;
+            color: white;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 25px;
+            }
+
+            .container {
+                padding: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Playwright Automation Framework</h1>
+    <p>Web Automation Testing Using Python and Playwright</p>
+</header>
+
+<div class="container">
+
+    <section>
+        <h2>1. Project Overview</h2>
+        <p>
+            This project is a web automation testing framework developed
+            using Python and Playwright.
+        </p>
+        <p>
+            It automates various web application elements using the
+            Page Object Model (POM) design pattern.
+            The framework focuses on reusable functions,
+            maintainable code and automated test execution.
+        </p>
+    </section>
+
+    <section>
+        <h2>2. Technologies Used</h2>
+        <span class="tech">Python</span>
+        <span class="tech">Playwright</span>
+        <span class="tech">VS Code</span>
+        <span class="tech">Git</span>
+        <span class="tech">GitHub</span>
+        <span class="tech">POM</span>
+    </section>
+
+    <section>
+        <h2>3. Application Under Test</h2>
+        <p>
+            Test Automation Practice Website:
+        </p>
+        <a href="https://testautomationpractice.blogspot.com/"
+           target="_blank">
+            Open Practice Website
+        </a>
+    </section>
+
+    <section>
+        <h2>4. Test Scenarios Automated</h2>
+        <ol>
+            <li>Browser launch and close</li>
+            <li>Text box automation</li>
+            <li>Radio button selection</li>
+            <li>Checkbox selection</li>
+            <li>Dropdown selection</li>
+            <li>Date Picker 1 automation</li>
+            <li>Date Picker 2 automation</li>
+            <li>Date range picker automation</li>
+            <li>Verification using assertions</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>5. Project Structure</h2>
+        <pre><code>playwright-testautomation-framework/
+│
+├── .gitignore
+├── README.md
+├── project-overview.html
+├── main.py
+├── browser_setup.py
+│
+└── pages/
+    ├── __init__.py
+    ├── practice_page.py
+    └── tests/
+        └── test_practice.py</code></pre>
+    </section>
+
+    <section>
+        <h2>6. Installation and Setup</h2>
+
+        <p><strong>Install Playwright:</strong></p>
+        <pre><code>pip install playwright</code></pre>
+
+        <p><strong>Install Chromium browser:</strong></p>
+        <pre><code>playwright install chromium</code></pre>
+
+        <p><strong>Execute the project:</strong></p>
+        <pre><code>python main.py</code></pre>
+    </section>
+
+    <section>
+        <h2>7. Key Features</h2>
+        <ul>
+            <li>Page Object Model implementation</li>
+            <li>Reusable Python functions and classes</li>
+            <li>Browser setup and teardown</li>
+            <li>Automated form interactions</li>
+            <li>Dropdown and date picker handling</li>
+            <li>Assertion-based verification</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>8. GitHub Repository</h2>
+        <p>
+            Explore the complete Python Playwright automation
+            framework and its source code.
+        </p>
+
+        <a class="github"
+           href="https://github.com/Mahalakshmichowdary1307/playwright-testautomation-framework"
+           target="_blank">
+            View Project on GitHub
+        </a>
+    </section>
+
+</div>
+
+<footer>
+    <p>Playwright Automation Framework | Python</p>
+    <p>Project Author: Mahalakshmi</p>
+</footer>
+
+</body>
+</html>
